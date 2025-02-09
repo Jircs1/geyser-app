@@ -32,7 +32,7 @@
     "@emotion/react": "^11.11.0",
     "@emotion/styled": "^11.11.0",
     "@giphy/js-fetch-api": "^4.9.3",
-    "@giphy/react-components": "^6.9.4",
+    "@giphy/react-components": "^10.0.0",
     "@hookform/resolvers": "^3.1.0",
     "@loadable/component": "^5.15.3",
     "@react-hookz/web": "^23.0.0",
