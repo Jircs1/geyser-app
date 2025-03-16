@@ -41,7 +41,7 @@
     "@remirror/pm": "^2.0.5",
     "@remirror/react": "^2.0.28",
     "@remirror/react-components": "^2.1.12",
-    "@remirror/react-editors": "^1.0.33",
+    "@remirror/react-editors": "^1.0.36",
     "@sentry/react": "^7.50.0",
     "@types/yup": "^0.32.0",
     "@vulpemventures/secp256k1-zkp": "^3.2.1",
